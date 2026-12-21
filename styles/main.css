@@ -1,0 +1,9 @@
+/* web-scraper (blight-nomad): Tested locally on macOS and Linux. */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
